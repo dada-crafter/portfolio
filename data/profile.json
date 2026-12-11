@@ -1,0 +1,22 @@
+{
+  "name": "Adam IUS",
+  "title": "Développeur polyvalent & créatif",
+  "seeking": "Recherche un stage de 14 semaines · mars 2027",
+  "intro": "Passionné par les nouvelles technologies, j'aime concevoir, développer et expérimenter autour de projets variés. Du développement logiciel aux systèmes embarqués, je cherche constamment à découvrir de nouvelles possibilités et à transformer mes idées en réalisations concrètes.",
+  "email": "adam.ius82@gmail.com",
+  "github": "",
+  "linkedin": "https://www.linkedin.com/in/adam-ius-17945232b",
+  "cv": "assets/documents/cv.pdf",
+  "domains": [
+    {"name": "Web & logiciel", "text": "Applications web, outils desktop."},
+    {"name": "IA & jeux", "text": "Assistant Discord, jeu en JavaFX."},
+    {"name": "Embarqué & IoT", "text": "Électronique et logiciel en interaction."},
+    {"name": "Conception", "text": "Analyse des besoins, UML, travail en équipe."}
+  ],
+  "about": [
+    {"title": "Parcours", "size": "w8", "text": "Étudiant en troisième année de BUT Informatique à l'IUT de Blagnac. Ce qui m'intéresse dans le développement, c'est la diversité des possibilités : logiciels, applications web, intelligence artificielle, systèmes embarqués et électronique."},
+    {"title": "Polyvalence", "size": "w4", "text": "Ce qui m'attire le plus, ce sont les projets qui combinent plusieurs domaines techniques."},
+    {"title": "Ce que je recherche", "size": "w6", "text": "Un stage de 14 semaines en développement logiciel ou informatique, en mars 2027, dans un environnement où je pourrai participer à des projets concrets, découvrir de nouvelles technologies et développer mes compétences."},
+    {"title": "Créativité", "size": "w6", "text": "J'aime expérimenter et transformer des idées en projets concrets. Cette créativité vient aussi du dessin, de la modélisation 3D, de l'animation et de la création d'univers fictifs."}
+  ]
+}

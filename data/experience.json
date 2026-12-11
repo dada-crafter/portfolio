@@ -1,0 +1,13 @@
+{
+  "experiences": [
+    {"role": "Stagiaire : projet SMARTLIGHTING", "org": "IRIT, Institut de Recherche en Informatique de Toulouse", "type": "Stage de 8 semaines", "dates": "2026",
+     "context": "Stage de recherche appliquée : conception d'un dispositif logiciel et électronique de détection automatique du passage de véhicules miniatures sur une maquette.",
+     "missions": ["Participation à la conception et au développement logiciel du dispositif", "Développement en C++ et Python", "Travail avec des capteurs et émetteurs infrarouges, un capteur NFC, Arduino et Raspberry Pi", "Réalisation d'un prototype fonctionnel"],
+     "tech": ["C++", "Python", "Arduino", "Raspberry Pi", "Infrarouge", "NFC"],
+     "skills": ["Développement en C++ et Python", "Conception logicielle", "Interaction entre logiciel et électronique", "Travail sur un dispositif de détection automatisée", "Expérimentation et résolution de problèmes techniques", "Découverte de la recherche appliquée"]}
+  ],
+  "education": [
+    {"name": "BUT Informatique, 3e année", "school": "IUT de Blagnac", "dates": "2026-2027"},
+    {"name": "Baccalauréat général, mention Bien", "school": "Lycée François Mitterrand, Moissac", "note": "Spécialités Mathématiques et NSI, option Mathématiques expertes"}
+  ]
+}

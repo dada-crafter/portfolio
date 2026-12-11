@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adam IUS — Développeur polyvalent & créatif</title>
+<meta name="description" content="Portfolio d'Adam IUS, étudiant en BUT Informatique à l'IUT de Blagnac, à la recherche d'un stage.">
+<meta property="og:title" content="Adam IUS — Développeur polyvalent & créatif">
+<meta property="og:description" content="Projets, compétences et parcours d'Adam IUS, étudiant en BUT Informatique.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/og.png"><!-- À REMPLACER : image 1200x630 -->
+<meta name="theme-color" content="#0B0D17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230B0D17'/%3E%3Cpath d='M8 24 16 7l8 17M11.5 19h9' stroke='%239B6DFF' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="logo" href="#accueil">ADAM IUS</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span></button>
+  <nav id="menu" aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a><a href="#experiences">Expériences</a><a href="#contact">Contact</a>
+    <a class="btn btn-sm" data-cv href="assets/documents/cv.pdf" download>CV</a>
+  </nav>
+</header>
+<main id="contenu">
+  <section class="hero" id="accueil" aria-labelledby="h-hero">
+    <div class="hero-text">
+      <p class="badge" id="seeking"></p>
+      <h1 id="h-hero"><span id="name">Adam IUS</span></h1>
+      <p class="role" id="role"></p>
+      <p class="lead" id="intro"></p>
+      <div class="cta">
+        <a class="btn" href="#projets">Découvrir mes projets</a>
+        <a class="btn btn-ghost" data-cv href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
+      </div>
+    </div>
+    <div class="hero-side bento" id="hero-cards" aria-label="En bref"></div>
+  </section>
+
+  <section id="apropos" aria-labelledby="h-about"><h2 id="h-about">À propos</h2><div class="bento" id="about"></div></section>
+
+  <section id="competences" aria-labelledby="h-skills"><h2 id="h-skills">Compétences</h2>
+    <p class="note" id="skills-note" hidden></p>
+    <ul class="legend" id="legend"></ul>
+    <div class="bento" id="skills"></div>
+  </section>
+
+  <section id="projets" aria-labelledby="h-proj"><h2 id="h-proj">Projets</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filtrer les projets"></div>
+    <div class="bento" id="projects" aria-live="polite"></div>
+  </section>
+
+  <section id="experiences" aria-labelledby="h-exp"><h2 id="h-exp">Expériences &amp; formation</h2>
+    <div class="bento" id="experience"></div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact"><h2 id="h-contact">Contact</h2>
+    <div class="bento" id="contact-cards"></div>
+  </section>
+</main>
+<footer class="footer"><p id="footer"></p></footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

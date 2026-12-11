@@ -1,0 +1,181 @@
+{
+ "provisional": false,
+ "levels": {
+  "regular": "Utilisé régulièrement",
+  "practiced": "Pratiqué",
+  "notions": "Notions"
+ },
+ "categories": [
+  {
+   "name": "Langages",
+   "size": "w6",
+   "items": [
+    {
+     "name": "Java",
+     "use": "Pendu, Conway",
+     "level": "regular"
+    },
+    {
+     "name": "Python",
+     "use": "Bot Discord, IRIT",
+     "level": "regular"
+    },
+    {
+     "name": "C++",
+     "use": "Stage IRIT",
+     "level": "practiced"
+    },
+    {
+     "name": "PHP",
+     "use": "Site e-commerce",
+     "level": "practiced"
+    },
+    {
+     "name": "JavaScript",
+     "use": "Web",
+     "level": "practiced"
+    },
+    {
+     "name": "TypeScript",
+     "use": "Panoramax",
+     "level": "practiced"
+    },
+    {
+     "name": "SQL",
+     "use": "Bases de données",
+     "level": "practiced"
+    },
+    {
+     "name": "Lua",
+     "use": "",
+     "level": "practiced"
+    }
+   ]
+  },
+  {
+   "name": "Frameworks & bibliothèques",
+   "size": "w6",
+   "items": [
+    {
+     "name": "Vue.js",
+     "use": "Panoramax",
+     "level": "practiced"
+    },
+    {
+     "name": "Django",
+     "use": "Panoramax",
+     "level": "practiced"
+    },
+    {
+     "name": "Django REST Framework",
+     "use": "API de Panoramax",
+     "level": "practiced"
+    },
+    {
+     "name": "JavaFX",
+     "use": "Jeu du Pendu",
+     "level": "practiced"
+    },
+    {
+     "name": "Symfony",
+     "use": "",
+     "level": "notions"
+    }
+   ]
+  },
+  {
+   "name": "Web",
+   "size": "w4",
+   "items": [
+    {
+     "name": "HTML",
+     "use": "Pages web",
+     "level": "regular"
+    },
+    {
+     "name": "CSS",
+     "use": "Mise en forme",
+     "level": "regular"
+    },
+    {
+     "name": "API REST",
+     "use": "Panoramax",
+     "level": "practiced"
+    }
+   ]
+  },
+  {
+   "name": "Bases de données",
+   "size": "w4",
+   "items": [
+    {
+     "name": "MySQL",
+     "use": "Site e-commerce",
+     "level": "practiced"
+    },
+    {
+     "name": "SQL",
+     "use": "Requêtes, modélisation",
+     "level": "practiced"
+    }
+   ]
+  },
+  {
+   "name": "Outils & environnements",
+   "size": "w4",
+   "items": [
+    {
+     "name": "Git / GitHub",
+     "use": "Versionnage",
+     "level": "regular"
+    },
+    {
+     "name": "Linux",
+     "use": "",
+     "level": "practiced"
+    },
+    {
+     "name": "Docker",
+     "use": "",
+     "level": "notions"
+    },
+    {
+     "name": "Raspberry Pi",
+     "use": "Stage IRIT",
+     "level": "notions"
+    },
+    {
+     "name": "Arduino",
+     "use": "Stage IRIT",
+     "level": "notions"
+    },
+    {
+     "name": "STM32",
+     "use": "",
+     "level": "notions"
+    }
+   ]
+  },
+  {
+   "name": "Méthodes & conception",
+   "size": "w12",
+   "items": [
+    {
+     "name": "UML",
+     "use": "Recueil des besoins",
+     "level": "practiced"
+    },
+    {
+     "name": "Programmation orientée objet",
+     "use": "Java, Python",
+     "level": "regular"
+    },
+    {
+     "name": "Architecture MVC",
+     "use": "Jeu du Pendu",
+     "level": "practiced"
+    }
+   ]
+  }
+ ]
+}
